@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body.body-home {
+    background-image: url("img/bg-home.jpeg");
+    background-size: cover;
+    background-position: right bottom;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* MENU PRINCIPAL DECORATIVO (Combinando com Azul e Amarelo) */
+header {
+    display: flex;
+    justify-content: center;
+    padding: 25px 20px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 12px 28px;
+    border-radius: 50px;
+    border: 2px solid #1e88e5;
+    box-shadow: 0 8px 25px rgba(30, 136, 229, 0.2);
+}
+
+nav a {
+    color: #0d47a1;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 10px 22px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+/* Efeito azul vibrante ao passar o mouse */
+nav a:hover {
+    background: linear-gradient(135deg, #1976d2, #42a5f5);
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(25, 118, 210, 0.35);
+}
+
+/* Botão ativo (Home) em amarelo vibrante */
+nav a.ativo {
+    background: linear-gradient(135deg, #ffb300, #ffca28);
+    color: #0d47a1;
+    box-shadow: 0 4px 12px rgba(255, 179, 0, 0.45);
+}
+
+/* CONTEÚDO PRINCIPAL (Posicionado logo abaixo do menu) */
+main {
+    max-width: 650px;
+    margin: 25px auto 0 auto;
+    padding: 15px 30px;
+    text-align: center;
+}
+
+main h1 {
+    color: #0d47a1;
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 0px #ffffff;
+}
+
+main p {
+    color: #153e75;
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    font-weight: 600;
+    text-shadow: 1px 1px 0px rgba(255, 255, 255, 0.8);
+}
+
+/* RODAPÉ */
+footer {
+    margin-top: auto;
+    text-align: center;
+    padding: 15px;
+    color: #0d47a1;
+    font-size: 14px;
+    font-weight: 700;
+    text-shadow: 1px 1px 0px #ffffff;
+}
